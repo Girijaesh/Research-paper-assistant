@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.vscode/
+.idea/
+artifacts/faiss_index/*
+!artifacts/faiss_index/.gitkeep
+*.pkl
